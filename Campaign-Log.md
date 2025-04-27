@@ -42,3 +42,22 @@ Back at Heron, Metamorphosis' dropship awaits them and they escape Samsa VI. The
 Jessica greet them back at the ship, and the crew goes to see Maas. He has become infected by the radio transmissions from Samsa VI, and explodes into carc-form. The crew kills him, but not without injury and effort. 
 
 As we leave the crew for now, the alarms were blaring with proximity alerts from an incoming spacecraft, locked on to their ship. The spacecraft comes from Samsa VI and moves faster than is natural.
+
+## Session 4
+The alien vessel fires upon the Metamorphosis as our crew decides to take evasive maneuvers. Even if this is successful, the torpedoes blast into the ship's hull. The crew had braced for impact in one of the escape pods. Strapped in, most of the crew members survive the incident without much injury, although Hashmi's logical core is shattered by the impact and terminates in a very human dead kind of way. Pug Linden rests his head too close to the window, and his hair takes fire. All hair and brows are incinerated down to the very roots and hair sacks. In addition, Pug is burnt on the cheek, which causes him to drool.
+The fire is put out by Rhaalag, always the man to solve problems, by throwing his hazard suit to douse the flames.
+To the crew's big surprise and relief, the alien vessel (a class VI ship(!!)), beams away to hyperspace, and the crew can relax. The nightmare at Samsa VI is officially over. 
+After Hashmi's termination, Barri activates properly, and the gang learns that Barri is nothing like Hashmi. Where Hashmi was nice, interested and proactive, Barri is anything but. It's unclear if this android has any good intentions at all, and is... well, kind of a jerk.
+
+During the 2 week trek to the closest space station, called Prospero's Dream, the team licks their wounds and catches up with rest and conversations. Pug edits videos and photos from the adventure into an amazing multimedial experience, and uploads to Hexanet. When the crew later becomes aware of this viral video, they point out that any footage and reports from the mission was under NDA, and they believe they now are in breach of contract. According to the small print, the Company will punish such disclosure at their own discretion.
+
+At Prospero's Dream, the team says farewell to Jessica for now, and she relates that she will be staying at Stellar Dream, a high end establishment, in room 303.
+
+The decontamination process is executed by some ruffians carrying foam guns. Additionally, all weapons was handed in for storage, although some crew members are able to hide/bribe to keep a bare minimum of survival gear.
+Loshe, the chief Dry Dock teamster, welcomes them to Prospero's and empathetically gifts Pug a caps in order for him to hide his massive hair injury.
+
+The team decides to deal with Rhaalag's injurys first, and visits Dr. Lunde's, where Lunde and his assistant, Looke, fixes him up for a small charge. The second most important topic is of course Pug's hair, or lack of. According to Lunde, Rosie's Charm is the best establishment for this.
+Rosie is a nice woman and immediately comforts Pug's injuries and they are irreparable with conventional cosmetical surgery. However, Rosie brings up her cosmetic arcane tome, and boils up a brew that contains a strand of Pug's pubic fibers. This is in turn rubbed across Pug's clean crown, and hair begins to grow again. Nothing like it was, but something. The crew donates Loshe's caps to Rosie before moving on. 
+As they are walking, Pug notices his video now hitting 3M views and is going viral. He's now a known person on Hexanet, but his hair might disguise him from the general public for now.
+
+At the end of the session, our heroes visits Stellar Burn, the largest bar on the space station and kicks back with some drinks. Rhaalag's money is being thrown left and right. At the bar, a person joins them, Jazz Jonasson, who recognizes Pug from his video and asks for Kvitekrist. Jazz is an old friend or acquaintance of Kvitekrist from his time in Stor-Noreg and is an adventurer wanting to spread the nation's good repoutation. Swears to Oxycontin from Earth from the company Pharmalootics. We end our adventure for now there, with the gang getting to know Jazz, and not really mourning that much. They are still alive, after all. 
