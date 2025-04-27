@@ -1,4 +1,6 @@
 # Players
+## Jazz Jonasson
+Score 1. From Stor-Noreg. Friend of Kvitekrist. Joins the crew at Stellar Burn. Medical doctor.
 ## Pug Linden. 
 Score 4. Ex-NPC. Marine, influencer. Has dog "M.I.A". Has had a hair "surgery" by Rosie at Prospero's Dream.
 ## Rhallag. 
