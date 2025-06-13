@@ -1,12 +1,12 @@
 # Players
 ## Jazz Jonasson
-Score 1. From Stor-Noreg. Friend of Kvitekrist. Joins the crew at Stellar Burn. Medical doctor.
+Score 2. From Stor-Noreg. Friend of Kvitekrist. Joins the crew at Stellar Burn. Medical doctor.
 ## Pug Linden. 
-Score 4. Ex-NPC. Marine, influencer. Has dog "M.I.A". Has had a hair "surgery" by Rosie at Prospero's Dream.
+Score 5. Ex-NPC. Now NPC again. Marine, influencer. Has dog "M.I.A". Has had a hair "surgery" by Rosie at Prospero's Dream. Drools.
 ## Rhallag. 
-Score 4. Scientist. Understands things. Too creative for own good. Barely survived tumbling sphere
-## Barri. 
-Score 4. Android couple, Barri inactive until Hashmi dies.
+Score 5. Scientist. Understands things. Too creative for own good. Barely survived tumbling sphere
+## Barri & Hashmi. 
+Score 5. Android couple, Barri inactive until Hashmi dies.
 Hashmi had S.L.A.N.G.E slickware installed (accepted dodgy EULA), and controls cyber-snake.
 Hashmi's long term memory and capacity in custody by Novos gang on Prospero's Dream
 # Deceased
