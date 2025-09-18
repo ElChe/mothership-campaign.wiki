@@ -100,5 +100,7 @@ As they press on, the crew now is very determined to search in random locations.
 
 Pressing on to the Kitchen, they encounter a gang of androids playing with black marbles and a bunch of inert androids encircling them, almost as if these were placed this way on purpose. Considering absolutely all options, our happy gang of adventurers decide the best option to be execution at close range. Chaos ensues. Mostly this fight is about Pug Linden, our beloved military influencer, being gang-banged by a dozen androids throwing themselves at him. Barri chooses the cheap and cowardly fashion of fight (i.e. running away, getting a few pot shots in), Jazz shooting into a crowd, sometimes failing, sometimes succeeding. 
 
-After the chaotic fight, Jazz is able to cure a wound from Pug
+After the chaotic fight, Jazz is able to cure a wound from Pug using his medical skills - jabbing his surgery knife into Pug's temple. This releases the remains of a tiny internal hemorrhage, and Pug's good to go and do some 'fluencing still.
+
+Picking up the marbles (is it treasure?), the crew nopes out of an encounter with a security android welded to a machine gun turret in the hallway connected to the canteen. Circling back via the reception, Jazz wonders if there's something familiar with the hung body, but doesn't pay it a lot of attention. In a storage room, they find yet another strange treasure, namely a bag full of pseudoflesh tongues. At this moment, a voice booms through the floor, and the Monarch introduces themselves. They understand that the Monarch wants them to replace cmdr Kilroy with an infiltrator android just like her, and promises 1M cr for their service. The crew kind of accepts. 
 
