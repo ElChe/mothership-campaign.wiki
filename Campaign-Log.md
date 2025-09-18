@@ -76,3 +76,29 @@ Before hitting the docks, the team are on the lookout for some new equipment and
 Back at the docks, all equipment are eventually returned, and Loshe finds them the shuttle "Spike II" captained by Kjusn Nalle. At this stage the 50k cr are all burnt, and yet hope is high for the future somehow.
 
 After a week of waiting, and rolling a single die as past-time onboard, they reach the blockade of the Deep. The crew has fortunately spent the entire week planning on how to get past the blockade, and yet finds themselves in a situation where they need to use their deepest diplomatic skills yet. Klaus Olham, the captain of the main Troop ship in the blockade is swayed by finding shared mindset with Jazz' national-racist views and his promise to procure the arch of the covenant, "der Bundeslade". The crew are allowed to pass with the promise to hand over the artefact on return or perish.
+
+## Session 6
+Aboard "Spike II", they are hailed by Arkady, aka "the first diver" from the Bell. The Bell is a repurposed exhaust engine made into home for divers of the Deep, and is Arkady's home. Arkady space walks and manually docs the umbilical to Spike II, and our crew makes it over to the Bell. This is the crew's absolute first encounter with Zero G, and they have a hard time determining how to make their brains consider up up and down down.
+
+Inside the Bell, they get to know Arkady as he guides them on a small tour within the creaking and abandoned thruster. It feels like an abandoned lighthouse, cold, dark, lit by candles, and yet - home.
+
+During the meet and greet, a messenger from Cmdr Kilroy of the blockade tells Arkady that....<insert>
+
+Arkady tells the crew that he is no longer able to keep diving, but asks them to help him kill the Monarch. He has deep knowledge on the Deep and its intricacies and might be a useful ally to have. 
+
+In the same room, a woman called Noriko appears and greets them and seems generally very nice and helpful, if a bit strange. She tells them of her desire to rescue the Minotaur and escape into the universe with them. She offers them advice on how to navigate the Labyrinth, and offer that the crew silently ignore. Perhaps they are in awe of this happy creature who only seems nice and don't mean no harm? She offers them sacrament in the chapel, and Jazz accepts this unknown proposition. He's an adventurer at heart, after all! Together, they make it back to the chapel where Noriko offers him a piece of flesh from the Minotaur, which Jazz gobbles down and is struck with thoughts about his own humanity to the degree that it stresses him out somewhat. Fortunately, Jazz finds some pleasure in spraying himself in the face with his pink spraycan of paint.
+
+Kneeling near the chapel they also meet the 3rd person residing in the Bell, namely the Ghost Eater. Talking out from a voice box, Ghost Eater let's them know about the ghosts in the machine. 
+
+Overall, the visit is rather short, as the crew are eager for adventure, and buys only some essentials such as an overpriced butt plug and some rope. 'Cause you'll never know!
+
+Arkady ships them over to the Deep, and teaches them the codeword when they want to be fetched back to the Bell. Inside, the crew finds that the first floor is a bit of a maze and they start their cartography while searching for pleasant surprises and the search for the artifact and Susanne Heyerdahl. After checking out the reception (keywords: dead body hanging from ceiling, bullet holes and casing), they continue going room by room in a tactical manner. They discover a rucksack which is now being carried around for no good reason.
+
+Inside a messy office, the dudes find a weird looking artifact strapped to an EMP mine. After some deliberation, they send the poor dog MIA to detonate the grenade. This plan seemed sane and it indeed was. Jazz picks up the artifact, Indy style, and examines it. It is a heavy smooth sphere with metal beetle legs. Jessica (God bless her patience) reveals that this item is of great interest to her employer and values it at at least 20M cr.
+
+As they press on, the crew now is very determined to search in random locations. In a canteen, Rhalaag discover a human tooth which seems eerily familiar. As he moves his tongue within his mouth, Rhalaag, to his horror finds the same tooth missing. Fortunately, Barri saves the day by slapping Rhalaag to the face. He had his tooth after all. Maybe. Still. The tooth is identical to his own, the medical doctor Jazz confirms this.
+
+Pressing on to the Kitchen, they encounter a gang of androids playing with black marbles and a bunch of inert androids encircling them, almost as if these were placed this way on purpose. Considering absolutely all options, our happy gang of adventurers decide the best option to be execution at close range. Chaos ensues. Mostly this fight is about Pug Linden, our beloved military influencer, being gang-banged by a dozen androids throwing themselves at him. Barri chooses the cheap and cowardly fashion of fight (i.e. running away, getting a few pot shots in), Jazz shooting into a crowd, sometimes failing, sometimes succeeding. 
+
+After the chaotic fight, Jazz is able to cure a wound from Pug
+
