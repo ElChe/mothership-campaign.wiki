@@ -2,7 +2,10 @@
 
 # Allies
 Jessica
+
 Pisk Rinnanson
+
+Arkady, the first diver
 
 # Debt
 - 50k cr Einherjer
