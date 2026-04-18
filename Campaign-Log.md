@@ -133,3 +133,25 @@ Back in the lounge, they peek into the closed airlock into the next room. And th
 In a split second, Barri shoots "Hopeful" through his brain with his pulse rifle, while Jazz makes the second child become the second martyr. Rhalaag imagines himself shooting Jazz in the face to stop this horrendous nightmare, but collects himself and points the gun at Jazz, screaming that he needs to stop right now. The third child "Trustworthy" disappears while he screams for Monarch to help.
 
 Again, the Monarch speaks to them and he is not a very happy them. He demands the group to sacrifice 23 tongues into the shrine-like statue, and Jazz, Barri and Rhalaag are very uncertain on their next steps.
+
+## Session 8
+The request to let go of their hard found tongues brings the group back together. Through Monarch´s countdown, Jazz tries to pocket Kvitekrist´s tongue, but this decision gets the better of him in the end. With 22 tongues sent into the sphincter opening yaw of the statue, and the countdown going 3-2...-1, Jazz eventually succcumbs under pressure and send the last tongue into the fleshy opening, avoiding the unknown consequences of facing Monarch´s wrath. Perhaps it was this uncharacteristic move that set the stage for what followed next on this floor?
+
+Satisfied, Monarch reminds them of their mission; to replace Cmdr. Kilroy with an infiltrator android copy of her.
+
+The screams from Trustworthy have died down, instead they here the tapping of children´s feet onto fleshy floor as a myriad of children flow into the room they´re in. Jazz is trying to remove the tongues of the 2 murdered children, but Monarch speaks to him and he changes his mind again. Is this a new Jazz we see?
+The room becomes cramped with children and they see an imposing figure sitting on a throne being carried by 10 children enter the room. The man presents himself as the Chosen King, speaks with a synthetic and amplified voice and wears something similar to a gasmask. Tubes go from his mask into amplifiers and speakers. The crew seeks passage through Eden and are eventually granted safe passage as long as they agree with the King´s desire to kill the Minotaur. The king withdraws after a short conversation.
+
+Feeling free to explore further, the crew enters a playground and observes the Chosen children´s advanced games and sports(?)-like activities. They are not welcomed simply accepted by the natives. Barri reflects that the speed and complexity of the children´s games far surpasses his computing powers.
+
+Through an adjacent door, the crew enters an android butchery(?). A butcher and some of the chosen are busy at work sorting android limbs into buckets. The butcher welcomes them, and establishes Barri as the psychotic murderbot part of the twin android model CK-R87z-B and asks him where he left his twin brother. There´s a staring contest as they back out. This new found tactic is so far resulting in a much higher survivability rate for the gang. 
+After the killing of the 2 children, both Pug and Jessica have gone quiet and are not actively interacting with the group. The crew ignores this.
+
+Exploring deeper, our heroes enter a massive "flesh garden" where Chosen slithers through openings in walls and quivering pillars of pseudoflesh. Collapsed exhibition booths dot the flesh-garden. 
+
+Here they are greeted by Bror Stellan, a solarian devout on the search for the Sunstone of Bornholm. The artefact is highly sought after and he has reason to believe it is hidden within the Deep. As he realises Jazz is from Stor Noreg and carries the emblem of Einherjer, friendship comes quickly to him and he fully believes this group to be his new family. Bror tells the crew he met Susanne Heyerdahl in the Dream while he was tending the garden outside the Church of Solaria. Since then they have been on a joint task to retrieve the sunstone but things went south in floor 2 where they barely escaped a group of androids. During the escape, Bror threw Susanne down a maintainace shaft to floor 3 and hid from the androids. While recounting his story, Jazz heals his gaping wound and the group accepts him as their guide, and they set out towards the maintainance shaft.
+
+Pug and Bror become very good friends as well, since Pug carries with him a plethora of videoes with different suns that Bror admire. Barri interrupts their sun-seance by hijacking the feed with offensive snuff.
+
+
+
