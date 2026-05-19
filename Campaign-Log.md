@@ -162,5 +162,32 @@ The crew lowers themselves down (after some looting of course), and during the d
 
 As they search the room, they find an old ID card of "Kadaspala", organic artist. What happens next is anyone´s guess.
 
+## Session 9
+
+Darkness. Zero G. Muted noise beyond the walls. A red light, pulsating like a dying heartbeat triggers something in our heroes. They start noticing that Pug and Jessica are having a conversation without them. Pug is comforting Jessica who seems upset. As they come closer, Jessica notices them and bursts out her true feeling about the situation: "Why did you do this? Are we... the bad ones?". It dawns on our friends that Jessica is questioning their choice of close range execution of child androids. For many, this would trigger reflection, personal growth and perhaps even insight. Here, however, we are served the definition of mansplaining and robo-splaining. Barri picks up a Chibi-figurine USB stick (with very scary looping video of the Minotaur inside), and shows a logical analogy of robo-killing. No one seems to notice the irony. Perhaps out of confusion, fear or mansplaining-fatigue, Jessica agrees to continue the journey with them.
+
+Rhalaag, although severely wounded, is very keen to continue their journey and they choose the door with the least background noise. During the following trek, Jazz extracts yet another android tongue (now carries only 1) from a floating corpse. They eventually enter a huge hall with 8 monolithic furnaces, adorned with android fingers with orange LEDs in the tips. On further inspection, each of the furnaces are daubed in grease depicting imagery of human suffering. Bror Stellan gains some comfort in the warmth, but this is an eerie place.
+
+Continuing their quest for ... so many things/people, they stumble into a cylyndric tunnel which opens up into a well-lit room. Within the room, they observe white padded walls and 3 chambers inside with locked doors. Adorned on the walls and ceiling are cameras and speakers, and from the speakers a synthetic voice booms its metallic welcome. This is Silus. Silus seems friendly, possibly sentient, but will not let them pass through their doors - unless they don fresh containment suits and present organic matter to feed the Maw in the Waste Flesh Reclamation room further in. They are at an impasse and decide to deal with this some other time (tm).
+
+Returning to the furnace, they realize too late that they are no longer alone. From the darkness, some 10 flashlights appear out of nowhere, and clanking foot steps and tactical commands are heard. They have maybe been followed, they don't really know. What they do know, however, is that Rhalaag in a moment of heroic desperation opens up fire towards the security androids(?). This is intuition from our logical friend. His colleagues and/or friends react in a wiser way, and withdraw quickly back towards the hallway whence they came.
+
+What follows will stay in our heroes' minds for a long time. As the main group runs and slides out of danger, they can only watch as Rhalaag in a ballet of violence pushes upwards to gain momentum towards the ceiling in an effort to dodge the hailstorm of small machine gun fire. The push, unfortunately, fails miserably. As Rhalaag lays his weight on his foot, it slips, and the push upwards becomes more of a slow float. Painful as it is to watch, one can but to be fascinated by the human anatomy as it is violently shredded to pieces and a gaping foot-long wound tears through Rhalaag's abdomen and cavity areas. He spins in place. Blood does not burst, it merely floats, erupts and stays still around Rhalaag's body. Jazz doesn't need his medical doctor's exam to assess the damage done, but this kind of violence scares him shitless.
+
+Inside the cylinder, the team makes a stand and creates a tactical maneuver that can be written field textbooks about. Forced to enter one and one, the security android meet a group of people with concentrated fire towards each individual. The firestorm is focused and deadly. From the situation, Bror Stellan shouts tactical instructions them with a voice that commands respect. This is combat perfection.
+
+In the silence that follows, even Barri expresses awe and respect for Stellan, as the Solarian devout runs after the last android in his attempt to escape, and tears him to shreads with his massive hands.
+
+Stellan later explains that his military background is from the Swedish special forces outfit Frosk-djevlarna, but also reveals a surprising degree in theology.
+
+Approaching Rhalaag's body, there are moments of reflection, sadness, memories. Followed by looting the corpse, and the group deciding to make use of what they now consider to be a perfect funeral for Rhalaag - furthering science by being fed to the Maw.
+
+Silus accepts their plan and is excited by the fact that Barri also hints at extra-terrestrial flesh from Samsa VI. The group enters a chute and drop down into half a G environment with padded walls, much like Silus' room. Stellan carrying the corpse of Rhalaag now feels the strain. From there, the group traverses several rooms that are very weird. Highlights include milk white trees that grow boneless fingers, hands, faces, eyes and tongues plucked by mute androids. A room designated for pseudomilk containers, another with a huge bulging pseudomilk digestion sac, a room with chalk-white balls of spikes that Silus seems to care for a lot, until they finally reach the Waste Flesh Reclamation room. 
+
+The stink in here is strong. Acidic chemicals burn the nostrils. Without much of a ceremony, Bror Stellan chucks Rhalaag's remains into the Maw, while Barri throws his tiny piece of an alien species inside. We zoom out as the group listens with fascination to the sounds of muscles straining, teeth clashing and Silus laughing.
+
+
+
+
 
 
